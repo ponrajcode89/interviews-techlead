@@ -1,0 +1,11 @@
+proc_list_width: 22
+procs:
+  app:
+    shell: exec ./scripts/run-app.sh
+    stop: SIGINT
+  tests:
+    shell: exec ./scripts/run-tests.sh
+    stop: SIGTERM
+  shell:
+    shell: exec zsh
+    stop: SIGKILL
